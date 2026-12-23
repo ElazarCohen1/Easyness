@@ -10,7 +10,7 @@ export default async function Navbar() {
 
 
   return (
-    <div>
+    <div className="fixed inset-x-0 top-0 z-70 lg:z-50">
       <NavClient 
       translations={{
         domains: t("Domains"),

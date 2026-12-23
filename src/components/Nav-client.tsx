@@ -35,7 +35,7 @@ export default function NavClient({
     <>
     <MobileNav translations={translations} scrolled={scrolled} />
     <header
-      className={`hidden lg:block fixed top-0 left-0 w-full z-50 hover:bg-white transition-colors ${
+      className={`hidden lg:block w-full hover:bg-white transition-colors ${
         scrolled ? "bg-white" : "bg-transparent"
       }`}
     >

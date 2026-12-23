@@ -30,7 +30,7 @@ export default function MobileNav({
     <>
       {/* NAV MOBILE */}
       <header
-        className={`lg:hidden fixed inset-x-0 top-0 z-50 transition-colors ${
+        className={`lg:hidden relative z-10 transition-colors ${
           open || scrolled ? "bg-white" : "bg-transparent"
         }`}
       >
@@ -51,7 +51,9 @@ export default function MobileNav({
             type="button"
             onClick={() => setOpen(!open)}
             aria-label={open ? "Fermer le menu" : "Ouvrir le menu"}
-            className="relative z-50 flex items-center justify-center w-10 h-10"
+            aria-expanded={open}
+            aria-controls="mobile-menu"
+            className="flex items-center justify-center w-10 h-10"
           >
             {open ? (
               <X size={28} strokeWidth={1.5} />
@@ -64,13 +66,16 @@ export default function MobileNav({
 
       {/* MENU */}
       <div
-        className={`lg:hidden fixed inset-0 z-40 overflow-y-auto bg-white pt-20 transition-all duration-300 ${
+        id="mobile-menu"
+        data-mobile-menu-open={open}
+        inert={!open}
+        className={`lg:hidden fixed inset-x-0 top-0 z-0 h-dvh overflow-y-auto overscroll-contain bg-white pt-20 transition-opacity duration-300 ${
           open
             ? "opacity-100 visible"
             : "opacity-0 invisible pointer-events-none"
         }`}
       >
-        <div className="flex min-h-full flex-col items-center justify-center gap-8 px-4 py-8">
+        <div className="flex min-h-full flex-col items-center justify-center gap-[clamp(0.5rem,3dvh,2rem)] px-4 py-[clamp(0.75rem,3dvh,2rem)]">
           <Link
             href="/domains"
             onClick={closeMenu}
