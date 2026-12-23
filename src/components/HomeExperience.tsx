@@ -2,14 +2,12 @@
 
 import type { CSSProperties } from "react";
 import { useTranslations } from "next-intl";
-import { ArrowUpRight } from "lucide-react";
 import { getImageProps } from "next/image";
 import homeImg from "@public/bg_home.png";
 import mobileImg from "@public/bg_home_mobile.png";
 import Chairs from "@/components/Chairs";
 import { chairs, mobileChairs } from "@/data/chairs";
 import ArcBubbleCarousel from "@/components/Bulles";
-import { Link } from "@/i18n/navigation";
 import ContactCTA from "./ContactCTA";
 import SectionDivider from "./SectionDivider";
 
@@ -53,7 +51,7 @@ export default function HomeExperience({ locale }: { locale: string }) {
 
   return (
     <div className="relative">
-      <section className="relative w-full bg-white pt-20 lg:pt-0" style={sceneStyle}>
+      <section className="relative w-full bg-white" style={sceneStyle}>
         <div className="home-hero-scene relative w-full overflow-hidden">
           <div className="home-hero-plane absolute">
             <picture className="absolute inset-0">
@@ -71,16 +69,6 @@ export default function HomeExperience({ locale }: { locale: string }) {
               <Chairs locale={locale} hotspots={mobileChairs} />
             </div>
           </div>
-        </div>
-        <div className="home-hero-touch-actions flex flex-col items-center gap-3 px-5 py-5 text-center">
-          <p className="text-sm leading-relaxed text-stone-600">{t("HotspotsHint")}</p>
-          <Link
-            href="/domains"
-            className="inline-flex min-h-11 items-center gap-2 rounded-full border border-[#a98c58]/50 px-5 py-2 text-sm font-medium text-[#6f5b37]"
-          >
-            {t("AllDomains")}
-            <ArrowUpRight size={16} aria-hidden />
-          </Link>
         </div>
       </section>
 

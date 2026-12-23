@@ -33,10 +33,6 @@ body {
   .home-hero-scene {
     max-height: max(100svh, var(--minimum-scene-height));
   }
-
-  .home-hero-touch-actions {
-    display: none;
-  }
 }
 
 @media (max-width: 63.999rem) and (orientation: portrait), (hover: none) and (orientation: portrait) {

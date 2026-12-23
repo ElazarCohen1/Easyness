@@ -25,20 +25,21 @@ export default function NavClient({
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 0);
 
-    window.addEventListener("scroll", handleScroll);
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
 
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   return (
     <>
-    <MobileNav translations={translations} />
+    <MobileNav translations={translations} scrolled={scrolled} />
     <header
-      className={`hidden lg:block fixed top-0 left-0 w-full z-50 bg-transparent  hover:bg-white ${
-        scrolled ? "bg-white" : ""
+      className={`hidden lg:block fixed top-0 left-0 w-full z-50 hover:bg-white transition-colors ${
+        scrolled ? "bg-white" : "bg-transparent"
       }`}
     >
-      <div className="max-w-7xl mx-auto px-6 h-28 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-6 h-28 grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center">
         <nav className="hidden lg:flex items-center gap-8">
           <Link
             href="/domains"
@@ -64,7 +65,7 @@ export default function NavClient({
           />
         </Link>
 
-        <div className="hidden lg:flex items-center gap-6">
+        <div className="hidden lg:flex items-center gap-6 justify-self-end">
           <Link
             href='/contact'
             className="text-md uppercase text-black hover:text-stone-900 transition-colors no-underline"

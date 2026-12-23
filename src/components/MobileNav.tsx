@@ -17,8 +17,10 @@ type NavTranslations = {
 
 export default function MobileNav({
   translations,
+  scrolled,
 }: {
   translations: NavTranslations;
+  scrolled: boolean;
 }) {
   const [open, setOpen] = useState(false);
 
@@ -27,12 +29,12 @@ export default function MobileNav({
   return (
     <>
       {/* NAV MOBILE */}
-      <header className="lg:hidden fixed top-0 left-0 w-full z-50">
-        <div
-          className={`h-20 px-5 flex items-center justify-between transition-colors ${
-            open ? "bg-white" : "bg-white/95 backdrop-blur-md"
-          }`}
-        >
+      <header
+        className={`lg:hidden fixed inset-x-0 top-0 z-50 transition-colors ${
+          open || scrolled ? "bg-white" : "bg-transparent"
+        }`}
+      >
+        <div className="h-20 px-5 flex items-center justify-between">
           {/* Logo */}
           <Link href="/" onClick={closeMenu}>
             <Image
