@@ -12,3 +12,76 @@
 body {
   @apply bg-slate-50 text-slate-900 antialiased;
 }
+
+.home-hero-scene {
+  aspect-ratio: var(--landscape-ratio);
+}
+
+.home-hero-plane {
+  left: 0;
+  top: 50%;
+  width: 100%;
+  aspect-ratio: var(--landscape-ratio);
+  transform: translateY(-50%);
+}
+
+.home-hero-portrait-points {
+  display: none;
+}
+
+@media (min-width: 64rem) and (hover: hover) and (pointer: fine) {
+  .home-hero-scene {
+    max-height: max(100svh, var(--minimum-scene-height));
+  }
+
+  .home-hero-touch-actions {
+    display: none;
+  }
+
+  .home-hero-tooltip {
+    display: block;
+  }
+}
+
+@media (max-width: 63.999rem) and (orientation: portrait), (hover: none) and (orientation: portrait) {
+  .home-hero-scene {
+    --portrait-height: 75svh;
+    aspect-ratio: auto;
+    height: var(--portrait-height);
+  }
+
+  .home-hero-plane {
+    top: auto;
+    bottom: 0;
+    left: 50%;
+    width: max(100%, calc(var(--portrait-height) * var(--portrait-width-ratio)));
+    aspect-ratio: var(--portrait-ratio);
+    transform: translateX(-50%);
+  }
+
+  .home-hero-landscape-points {
+    display: none;
+  }
+
+  .home-hero-portrait-points {
+    display: block;
+  }
+}
+
+@media (max-aspect-ratio: 3/8) {
+  .home-hero-portrait-points [data-hotspot-id="mobile-fiscal"],
+  .home-hero-portrait-points [data-hotspot-id="mobile-commercial"] {
+    display: none;
+  }
+}
+
+@media (max-width: 63.999rem) and (orientation: landscape), (hover: none) and (orientation: landscape) {
+  .home-hero-scene {
+    max-height: max(75svh, var(--landscape-min-height));
+  }
+
+  .home-hero-plane {
+    top: clamp(calc(100% - var(--landscape-height)), calc(50% - var(--landscape-focus)), 0px);
+    transform: none;
+  }
+}

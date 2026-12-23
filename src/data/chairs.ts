@@ -3,7 +3,7 @@ import type { Hotspot } from "@/types/hotspot";
 export const chairs: Hotspot[] = [
   {
     id: "chair-1",
-    name: "Juridique",
+    labelKey: "Items.juridique.Title",
     href: "/domains/juridique",
     x: 0.13,
     y: 45.55,
@@ -13,7 +13,7 @@ export const chairs: Hotspot[] = [
   },
   {
     id: "chair-2",
-    name: "Fiscal",
+    labelKey: "Items.fiscal.Title",
     href: "/domains/fiscal",
     x: 16.57,
     y: 47.00,
@@ -23,7 +23,7 @@ export const chairs: Hotspot[] = [
   },
   {
     id: "chair-3",
-    name: "comptable",
+    labelKey: "Items.comptable.Title",
     href: "/domains/comptable",
     x: 52.81,
     y: 47.82,
@@ -33,7 +33,7 @@ export const chairs: Hotspot[] = [
   },
   {
     id: "chair-4",
-    name: "Chaise 3",
+    labelKey: "Items.financier.Title",
     href: "/domains/financier",
     x: 74.26,
     y: 47.52,
@@ -43,7 +43,7 @@ export const chairs: Hotspot[] = [
   },
   {
     id: "chair-5",
-    name: "Commercial",
+    labelKey: "Items.commercial.Title",
     href: "/domains/commercial",
     x: 86.25,
     y: 46.09,
@@ -53,13 +53,57 @@ export const chairs: Hotspot[] = [
   },
   {
     id: "Table",
-    name: "All",
+    labelKey: "PageTitle",
     href: "/domains",
     x: 45.74,
     y: 70.04,
     width: 10.00,
     height: 16.00,
     description:'',
+  },
+];
+
+// Coordonnées en pourcentage de bg_home_mobile.png.
+export const mobileChairs: Hotspot[] = [
+  {
+    id: "mobile-fiscal",
+    labelKey: "Items.fiscal.Title",
+    href: "/domains/fiscal",
+    x: 15,
+    y: 56,
+    width: 10,
+    height: 12,
+    description: "",
+  },
+  {
+    id: "mobile-comptable",
+    labelKey: "Items.comptable.Title",
+    href: "/domains/comptable",
+    x: 45,
+    y: 56,
+    width: 10,
+    height: 12,
+    description: "",
+  },
+  {
+    id: "mobile-commercial",
+    labelKey: "Items.commercial.Title",
+    href: "/domains/commercial",
+    x: 75,
+    y: 56,
+    width: 10,
+    height: 12,
+    description: "",
+  },
+  {
+    id: "mobile-table",
+    labelKey: "PageTitle",
+    href: "/domains",
+    x: 45,
+    y: 75,
+    width: 10,
+    height: 12,
+    description: "",
   },
 ];
 

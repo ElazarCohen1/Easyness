@@ -11,7 +11,10 @@
     "Hero": {
       "Eyebrow": "Nos domaines d'intervention",
       "TitleLine1": "Un accompagnement personnalisé,",
-      "TitleLine2": "quel que soit votre besoin"
+      "TitleLine2": "quel que soit votre besoin",
+      "HotspotsHint": "Touchez les points pour explorer nos domaines.",
+      "AllDomains": "Tous nos domaines",
+      "HotspotDescription": "Découvrez ce domaine et son approche."
     },
     "Bubbles": {
       "Administrative": "Administratif",

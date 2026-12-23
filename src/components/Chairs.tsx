@@ -1,26 +1,18 @@
 import { chairs } from "@/data/chairs";
+import type { Hotspot } from "@/types/hotspot";
 import Chair from "./Chair";
-import type { MotionValue } from "framer-motion";
 
-function Chairs({
-  locale,
-  scrollProgress,
-}: {
-  locale: string;
-  scrollProgress?: MotionValue<number>;
-}) {
+function Chairs({ locale, hotspots = chairs }: { locale: string; hotspots?: Hotspot[] }) {
   return (
-    <div className="hidden md:block">
-      {chairs.map((chair) => (
+    <>
+      {hotspots.map((chair) => (
         <Chair
           key={chair.id}
           chair={chair}
           locale={locale}
-          fadeOnScroll={chair.id === "Table"}
-          scrollProgress={scrollProgress}
         />
       ))}
-    </div>
+    </>
   );
 }
 

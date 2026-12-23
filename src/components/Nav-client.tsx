@@ -34,12 +34,12 @@ export default function NavClient({
     <>
     <MobileNav translations={translations} />
     <header
-      className={`hidden md:block fixed top-0 left-0 w-full z-50 bg-transparent  hover:bg-white ${
+      className={`hidden lg:block fixed top-0 left-0 w-full z-50 bg-transparent  hover:bg-white ${
         scrolled ? "bg-white" : ""
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 h-28 flex items-center justify-between">
-        <nav className="hidden md:flex items-center gap-8">
+        <nav className="hidden lg:flex items-center gap-8">
           <Link
             href="/domains"
             className="text-md uppercase text-black hover:text-stone-900 transition-colors no-underline"
@@ -64,7 +64,7 @@ export default function NavClient({
           />
         </Link>
 
-        <div className="hidden md:flex items-center gap-6">
+        <div className="hidden lg:flex items-center gap-6">
           <Link
             href='/contact'
             className="text-md uppercase text-black hover:text-stone-900 transition-colors no-underline"

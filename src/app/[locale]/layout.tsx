@@ -26,7 +26,7 @@ export default async function LocaleLayout({
 
   const messages = await getMessages();
   return (
-    <html lang={locale} className="scroll-smooth">
+    <html lang={locale} className="scroll-smooth" suppressHydrationWarning>
       <body className="min-h-screen flex flex-col">
         <NextIntlClientProvider locale={locale} messages={messages}>
           <Navbar />

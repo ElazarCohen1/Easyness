@@ -1,6 +1,6 @@
 export type Hotspot = {
   id: string;
-  name: string;
+  labelKey: string;
   href: string;
   x: number;
   y: number;

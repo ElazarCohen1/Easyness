@@ -21,8 +21,6 @@ const MAX_SCALE = 1;
 const ARC_HEIGHT = 260;
 const FOCUS_RANGE = 1.2;
 
-const DRAG_SENSITIVITY = 1 / SPACING;
-
 // Clés correspondant à Home.Bubbles.* dans common.json
 const BUBBLES: { key: string; icon: LucideIcon }[] = [
   { key: "Administrative", icon: FileText },
@@ -42,20 +40,30 @@ function wrapSlot(slot: number) {
 export default function ArcBubbleCarousel() {
   const t = useTranslations("Home.Bubbles");
   const progress = useMotionValue(0);
-  const [mounted, setMounted] = useState(false);
+  const carouselRef = useRef<HTMLDivElement>(null);
+  const [width, setWidth] = useState(0);
 
   const lastX = useRef<number | null>(null);
   const isDragging = useRef(false);
 
-  useState(() => {
-    setMounted(true);
-  });
+  useEffect(() => {
+    const carousel = carouselRef.current;
+    if (!carousel) return;
 
-  if (!mounted) {
-    return null;
-  }
+    const updateWidth = () => setWidth(carousel.clientWidth);
+    updateWidth();
+
+    const observer = new ResizeObserver(updateWidth);
+    observer.observe(carousel);
+    return () => observer.disconnect();
+  }, []);
+
+  const spacing = Math.max(1, Math.min(SPACING, width * 0.52));
+  const bubbleSize = Math.min(BUBBLE_SIZE, Math.max(128, width * 0.36));
+  const arcHeight = Math.min(ARC_HEIGHT, width * 0.26);
 
   function startDrag(e: React.PointerEvent<HTMLDivElement>) {
+    progress.stop();
     isDragging.current = true;
     lastX.current = e.clientX;
     e.currentTarget.setPointerCapture(e.pointerId);
@@ -65,7 +73,7 @@ export default function ArcBubbleCarousel() {
     if (!isDragging.current || lastX.current === null) return;
 
     const deltaX = e.clientX - lastX.current;
-    progress.set(progress.get() - deltaX * DRAG_SENSITIVITY);
+    progress.set(progress.get() - deltaX / spacing);
     lastX.current = e.clientX;
   }
 
@@ -86,21 +94,25 @@ export default function ArcBubbleCarousel() {
   }
 
   return (
-    <div className="relative left-1/2 -mx-[50vw] w-screen">
+    <div className="relative w-full" style={{ containerType: "inline-size" }}>
       <div
+        ref={carouselRef}
         onPointerDown={startDrag}
         onPointerMove={handlePointerMove}
         onPointerUp={endDrag}
         onPointerCancel={endDrag}
-        className="relative h-110 w-full overflow-hidden select-none touch-none cursor-grab active:cursor-grabbing"
+        className="relative h-[clamp(15rem,66cqw,27.5rem)] w-full cursor-grab touch-pan-y overflow-hidden select-none active:cursor-grabbing"
       >
-        {BUBBLES.map((bubble, index) => (
+        {width > 0 && BUBBLES.map((bubble, index) => (
           <Bubble
             key={bubble.key}
             progress={progress}
             index={index}
             label={t(bubble.key)}
             Icon={bubble.icon}
+            spacing={spacing}
+            size={bubbleSize}
+            arcHeight={arcHeight}
           />
         ))}
       </div>
@@ -113,16 +125,21 @@ function Bubble({
   index,
   label,
   Icon,
+  spacing,
+  size,
+  arcHeight,
 }: {
   progress: ReturnType<typeof useMotionValue<number>>;
   index: number;
   label: string;
   Icon: LucideIcon;
+  spacing: number;
+  size: number;
+  arcHeight: number;
 }) {
-  const [mounted, setMounted] = useState(false);
   const slot = useTransform(progress, (p) => wrapSlot(index - p));
 
-  const x = useTransform(slot, (s) => s * SPACING);
+  const x = useTransform(slot, (s) => s * spacing);
 
   const normalized = useTransform(slot, (s) => Math.min(1, Math.abs(s) / FOCUS_RANGE));
 
@@ -131,7 +148,7 @@ function Bubble({
     (distance) => MIN_SCALE + (MAX_SCALE - MIN_SCALE) * (1 - distance)
   );
 
-  const y = useTransform(normalized, (distance) => -Math.pow(distance, 1.7) * ARC_HEIGHT);
+  const y = useTransform(normalized, (distance) => -Math.pow(distance, 1.7) * arcHeight);
 
   const opacity = useTransform(normalized, (distance) => {
     if (distance >= 1) return 0;
@@ -145,13 +162,6 @@ function Bubble({
 
   const pointerEvents = useTransform(opacity, (value) => (value < 0.1 ? "none" : "auto"));
 
-  useEffect(() => {
-    setMounted(true);
-  }, []);
-
-  if (!mounted) {
-    return null;
-  }
   return (
     <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">
       <motion.div
@@ -162,20 +172,20 @@ function Bubble({
           opacity,
           rotate,
           pointerEvents,
-          width: BUBBLE_SIZE,
-          height: BUBBLE_SIZE,
+          width: size,
+          height: size,
         }}
         className="
           flex flex-col items-center justify-center gap-3
           rounded-full border border-[#c9b48a]/35
           bg-stone-900/70 backdrop-blur-sm
-          px-6 text-center
+          px-3 text-center md:px-6
           shadow-[0_10px_40px_rgba(0,0,0,0.45)]
           will-change-transform
         "
       >
         <Icon className="h-6 w-6 text-[#c9b48a]" strokeWidth={1.5} />
-        <span className="text-sm font-medium uppercase tracking-widest text-[#f3e6c8]">
+        <span className="text-xs font-medium uppercase tracking-wider text-[#f3e6c8] md:text-sm md:tracking-widest">
           {label}
         </span>
       </motion.div>

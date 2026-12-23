@@ -27,10 +27,10 @@ export default function MobileNav({
   return (
     <>
       {/* NAV MOBILE */}
-      <header className="md:hidden fixed top-0 left-0 w-full z-50">
+      <header className="lg:hidden fixed top-0 left-0 w-full z-50">
         <div
           className={`h-20 px-5 flex items-center justify-between transition-colors ${
-            open ? "bg-white" : "bg-transparent"
+            open ? "bg-white" : "bg-white/95 backdrop-blur-md"
           }`}
         >
           {/* Logo */}
@@ -62,13 +62,13 @@ export default function MobileNav({
 
       {/* MENU */}
       <div
-        className={`md:hidden fixed inset-0 z-40 bg-white transition-all duration-300 ${
+        className={`lg:hidden fixed inset-0 z-40 overflow-y-auto bg-white pt-20 transition-all duration-300 ${
           open
             ? "opacity-100 visible"
             : "opacity-0 invisible pointer-events-none"
         }`}
       >
-        <div className="h-full flex flex-col items-center justify-center gap-8">
+        <div className="flex min-h-full flex-col items-center justify-center gap-8 px-4 py-8">
           <Link
             href="/domains"
             onClick={closeMenu}
