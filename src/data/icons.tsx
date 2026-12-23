@@ -7,6 +7,7 @@ import {
   Gem,
   Banknote,
   ShieldAlert,
+  Users,
   Home as HomeIcon,
   type LucideIcon,
 } from "lucide-react";
@@ -23,4 +24,5 @@ export const ICONS: Record<DomainId, LucideIcon> = {
   bancaire: Banknote,
   immobilier: HomeIcon,
   Fraud: ShieldAlert,
+  coaching: Users,
 };

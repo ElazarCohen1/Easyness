@@ -143,12 +143,12 @@
     }
   },
   "Presentation": {
-    "Title": "L'expertise Easyness",
+    "Title": "Notre expertise",
     "Eyebrow": "À propos d'Easyness",
     "Subtitle": "Un accompagnement administratif sur-mesure, pensé pour vous simplifier la vie.",
-    "Paragraph1": "Easyness accompagne particuliers et professionnels dans l'ensemble de leurs démarches administratives, avec une approche claire, réactive et sans jargon inutile.",
-    "Paragraph2": "De la constitution d'un dossier fiscal à la gestion d'une succession, en passant par le suivi comptable, financier, commercial ou immobilier, notre équipe prend en charge chaque étape avec rigueur.",
-    "Paragraph3": "Lorsqu'un dossier nécessite une expertise juridique approfondie, nous nous appuyons sur un réseau d'avocats partenaires, pour garantir à chaque client un accompagnement complet et sécurisé, du premier contact jusqu'à la résolution.",
+    "Paragraph1": "Une écoute personnalisée et du professionnalisme permettent à Easyness de solutionner vos problématiques de manière efficace depuis des années.",
+    "Paragraph2": "Vous recherchez un interlocuteur haut de gamme pour vos biens précieux, une solution rapide et efficace ? N'hésitez plus !",
+    "Paragraph3": "EASYNESS vous prend en main et vous assiste auprès d'un large réseau de professionnels et d'avocats judiciaires soigneusement choisis et adaptés à votre cas.",
     "Values": {
       "Title": "Nos valeurs",
       "List": [
@@ -173,11 +173,11 @@
   },
   "Domains": {
     "PageEyebrow": "Nos domaines d'intervention",
-    "PageTitle": "Nos Domaines",
+    "PageTitle": "Nos domaines",
     "PageSubtitle": "Un accompagnement personnalisé et méticuleux pour solutionner votre problématique avec professionalisme et serieux.",
     "DiscoverLabel": "Découvrir",
     "DetailEyebrow": "Domaine d'expertise",
-    "ServicesLabel": "Ce que nous faisons",
+    "ServicesLabel": "Notre intervention",
     "BackLink": "Retour aux domaines",
     "Items": {
       "juridique": {
@@ -193,22 +193,21 @@
       },
       "fiscal": {
         "Title": "Fiscalité",
-        "Intro": "Assistance pour toute démarche auprès des administrations fiscales et conseils.",
-        "Description": "De la déclaration de revenus aux situations fiscales plus complexes, nous vous accompagnons pour comprendre vos obligations et optimiser votre fiscalité dans le respect de la réglementation en vigueur.",
+        "Intro": "Conseils personnalisés selon votre profil.",
         "Services": [
           "Déclarations fiscales et suivi administratif",
           "Optimisation de votre situation fiscale",
-          "Accompagnement en cas de contrôle fiscal",
-          "Conseils personnalisés selon votre profil"
+          "Conseils et assistance en matière de gestion et de contrôle",
+          "Ajustement en accord avec les nouvelles réglementations"
         ]
       },
       "comptable": {
         "Title": "Comptabilité",
-        "Intro": "Assistance pour une gestion comptable rigoureuse et en accord avec les nouvelles législations pour vous simplifier le quotidien.",
-        "Description": "Nous prenons en charge le suivi de vos comptes, la préparation de vos documents comptables et vous orientons vers les bons interlocuteurs pour une gestion saine et transparente de votre activité ou de votre patrimoine.",
+        "Intro": "Une gestion comptable adaptée et rigoureuse pour vous permettre de vous consacrer uniquement à votre travail.",
         "Services": [
-          "Suivi et organisation de vos documents comptables",
-          "Préparation des éléments pour votre expert-comptable",
+          "Préparation de vos documents comptables",
+          "Orientation vers les bons interlocuteurs pour une gestion saine et transparente de votre activité ou de votre patrimoine",
+          "Préparation des éléments comptables",
           "Aide à la mise en place d'outils de suivi",
           "Accompagnement dans vos démarches comptables"
         ]
@@ -225,59 +224,69 @@
         ]
       },
       "commercial": {
-        "Title": "Commercial",
-        "Intro": "Conseil et assistance pour tout projet commercial.",
-        "Description": "Nous vous accompagnons dans la structuration et le suivi de vos relations commerciales, la rédaction de vos contrats et la gestion des démarches liées à votre activité.",
+        "Title": "Commercial, droit des contrats",
+        "Intro": "Conseils et assistance pour vos projets commerciaux et vos contrats.",
         "Services": [
-          "Rédaction et relecture de contrats commerciaux",
-          "Accompagnement dans vos négociations",
-          "Suivi de vos démarches administratives commerciales",
-          "Conseils adaptés à votre secteur d'activité"
+          "Conseils et assistance pour tout projet commercial",
+          "Rédaction de contrats en votre faveur",
+          "Application d'un contrat afin de faire valoir vos droits",
+          "Négociation de contrats"
         ]
       },
       "patrimonial": {
-        "Title": "Patrimoniale",
-        "Intro": "Conseils et assistance afin de protéger votre patrimone en toute confiance.",
-        "Description": "Succession, transmission, organisation patrimoniale : nous vous accompagnons à chaque étape pour protéger vos biens et préparer sereinement l'avenir de votre famille.",
+        "Title": "Patrimoine",
+        "Intro": "Protégez votre patrimoine.",
+        "Description": "Easyness, une assistance professionnelle et sérieuse pour vos projets.",
         "Services": [
           "Accompagnement dans les démarches de succession",
-          "Conseils en organisation et transmission patrimoniale",
-          "Aide à la constitution de votre dossier",
-          "Coordination avec notaires et avocats partenaires"
+          "Conseils et organisation en vue de la transmission patrimoniale",
+          "Accompagnement auprès de nos notaires et avocats partenaires"
         ]
       },
       "bancaire": {
         "Title": "Bancaire",
-        "Intro": "Un appui concret pour vos démarches bancaires.",
-        "Description": "Ouverture de compte, financement, relation avec votre établissement bancaire : nous vous accompagnons pour simplifier vos échanges et défendre au mieux vos intérêts.",
+        "Intro": "Une assistance efficace pour vos démarches bancaires.",
         "Services": [
-          "Accompagnement dans vos démarches bancaires",
-          "Aide à la constitution de dossiers de financement",
-          "Médiation avec votre établissement bancaire",
-          "Suivi personnalisé de votre dossier"
+          "Choix de la banque",
+          "Ouverture de compte",
+          "Financement, aide à la constitution du dossier",
+          "Accompagnement pour simplifier les échanges et défendre vos droits",
+          "Suivi personnalisé de votre dossier",
+          "Négociation avec votre établissement bancaire",
+          "Recherches successorales"
         ]
       },
       "immobilier": {
-        "Title": "Projet Immobilier & Locatif",
-        "Intro": "Protection et récupération des loyers envers des exploitants ou des locataires.",
-        "Description": "Achat, vente, location ou gestion locative : nous vous accompagnons à chaque étape de votre projet immobilier, avec un suivi administratif rigoureux et personnalisé.",
+        "Title": "Projet immobilier, locatif",
+        "Intro": "Notre expertise et notre professionnalisme au service de vos biens.",
+        "ServicesLabel": "Conseils et assistance pour tout",
         "Services": [
-          "Accompagnement dans vos démarches d'achat ou de vente",
-          "Gestion des dossiers de location",
-          "Suivi administratif de votre projet immobilier",
-          "Conseils adaptés à votre situation"
+          "Achat, vente, location",
+          "Gestion locative",
+          "Suivi administratif",
+          "Gestion et entretien de votre bien en cas d'absence à l'étranger",
+          "Récupération de loyers auprès d'exploitants de résidences seniors, de tourisme ou d'EHPAD"
         ]
       },
-      
       "Fraud": {
-        "Title": "Fraudes",
-        "Intro": "Récupération auprès de votre établissement bancaire des sommes indiment prélevées.",
-        "Description": "Achat, vente, location ou gestion locative : nous vous accompagnons à chaque étape de votre projet immobilier, avec un suivi administratif rigoureux et personnalisé.",
+        "Title": "Fraude",
+        "Intro": "Une assistance en cas de détournement de fonds via Internet.",
         "Services": [
-          "Accompagnement dans vos démarches d'achat ou de vente",
-          "Gestion des dossiers de location",
-          "Suivi administratif de votre projet immobilier",
-          "Conseils adaptés à votre situation"
+          "Récupération de fonds auprès de votre établissement bancaire en cas de détournement de sommes via Internet",
+          "Étude des relevés bancaires et des échanges de courriels",
+          "Suivi des fonds détournés",
+          "Intervention personnalisée et urgente auprès des banques concernées"
+        ]
+      },
+      "coaching": {
+        "Title": "Coaching en management",
+        "Intro": "Mission de management ponctuelle.",
+        "Services": [
+          "Analyse de la problématique",
+          "Proposition de solutions concrètes",
+          "Intervention dans les locaux et auprès du personnel avec formation si nécessaire",
+          "Coaching jusqu'à la résolution du problème",
+          "Analyse de rentabilité et résolution des problématiques du personnel"
         ]
       }
     }

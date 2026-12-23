@@ -8,7 +8,8 @@ export const domainIds = [
   "patrimonial",
   "bancaire",
   "immobilier",
-  "Fraud"
+  "Fraud",
+  "coaching"
 ] as const;
 
 export type DomainId = (typeof domainIds)[number];

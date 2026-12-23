@@ -143,12 +143,12 @@
     }
   },
   "Presentation": {
-    "Title": "The Easyness Expertise",
+    "Title": "Our expertise",
     "Eyebrow": "About Easyness",
     "Subtitle": "Tailored administrative support, designed to make your life simpler.",
-    "Paragraph1": "Easyness supports individuals and professionals through all of their administrative procedures, with a clear, responsive approach and no unnecessary jargon.",
-    "Paragraph2": "From putting together a tax file to managing an estate, through accounting, financial, commercial, or real estate follow-up, our team handles every step with rigor.",
-    "Paragraph3": "When a case requires in-depth legal expertise, we rely on a network of partner lawyers, ensuring every client gets complete, secure support from first contact through to resolution.",
+    "Paragraph1": "Through personalised attention and professionalism, Easyness has been effectively resolving your concerns for years.",
+    "Paragraph2": "Are you looking for a premium service for your valuable assets and a fast, effective solution? Look no further!",
+    "Paragraph3": "EASYNESS takes care of your case and supports you through a wide network of professionals and litigation lawyers carefully selected to suit your situation.",
     "Values": {
       "Title": "Our values",
       "List": [
@@ -173,11 +173,11 @@
   },
   "Domains": {
     "PageEyebrow": "Our areas of expertise",
-    "PageTitle": "Our Domains",
+    "PageTitle": "Our domains",
     "PageSubtitle": "Personalized and meticulous support to address your legal concerns with professionalism and diligence.",
     "DiscoverLabel": "Discover",
     "DetailEyebrow": "Area of expertise",
-    "ServicesLabel": "What we do",
+    "ServicesLabel": "Our services",
     "BackLink": "Back to domains",
     "Items": {
       "juridique": {
@@ -193,22 +193,21 @@
       },
       "fiscal": {
         "Title": "Taxation",
-        "Intro": "Assistance with all procedures involving tax authorities, along with expert advice.",
-        "Description": "From income tax returns to more complex tax situations, we help you understand your obligations and optimise your taxation in full compliance with current regulations.",
+        "Intro": "Personalised advice based on your profile.",
         "Services": [
           "Tax returns and administrative follow-up",
           "Optimisation of your tax situation",
-          "Support in the event of a tax audit",
-          "Personalised advice based on your profile"
+          "Advice and assistance with tax management and audits",
+          "Adjustments in line with new regulations"
         ]
       },
       "comptable": {
         "Title": "Accounting",
-        "Intro": "Support with rigorous accounting management in compliance with the latest legislation, making your day-to-day life easier.",
-        "Description": "We take care of tracking your accounts, preparing your accounting documents, and directing you to the right contacts for sound, transparent management of your activity or assets.",
+        "Intro": "Tailored, rigorous accounting management so you can focus entirely on your work.",
         "Services": [
-          "Tracking and organising your accounting documents",
-          "Preparing information for your accountant",
+          "Preparation of your accounting documents",
+          "Guidance towards the right professionals for sound, transparent management of your business or assets",
+          "Preparation of accounting information",
           "Help setting up tracking tools",
           "Support with your accounting procedures"
         ]
@@ -225,58 +224,69 @@
         ]
       },
       "commercial": {
-        "Title": "Commercial",
-        "Intro": "Advice and assistance for all your business ventures.",
-        "Description": "We support you in structuring and managing your business relationships, drafting your contracts, and handling the procedures related to your activity.",
+        "Title": "Commercial and contract law",
+        "Intro": "Advice and assistance with your business projects and contracts.",
         "Services": [
-          "Drafting and reviewing commercial contracts",
-          "Support during negotiations",
-          "Follow-up of your commercial administrative procedures",
-          "Advice tailored to your sector"
+          "Advice and assistance for all business projects",
+          "Drafting contracts that protect your interests",
+          "Enforcing contracts to uphold your rights",
+          "Contract negotiation"
         ]
       },
       "patrimonial": {
-        "Title": "Estate Planning",
-        "Intro": "Advice and assistance to protect your assets with confidence.",
-        "Description": "Succession, transfer, estate organisation: we support you every step of the way to protect your assets and prepare calmly for your family's future.",
+        "Title": "Estate planning",
+        "Intro": "Protect your assets.",
+        "Description": "Easyness provides professional and reliable assistance with your projects.",
         "Services": [
           "Support with succession procedures",
-          "Advice on estate organisation and transfer",
-          "Help preparing your file",
-          "Coordination with partner notaries and lawyers"
+          "Advice and planning for the transfer of your assets",
+          "Support with our partner notaries and lawyers"
         ]
       },
       "bancaire": {
         "Title": "Banking",
-        "Intro": "Concrete support for your banking procedures.",
-        "Description": "Account opening, financing, relations with your bank: we help simplify your exchanges and best defend your interests.",
+        "Intro": "Effective assistance with your banking procedures.",
         "Services": [
-          "Support with your banking procedures",
-          "Help preparing financing applications",
-          "Mediation with your bank",
-          "Personalised follow-up of your file"
+          "Choosing a bank",
+          "Opening an account",
+          "Financing and help preparing your application",
+          "Support to simplify communication and defend your rights",
+          "Personalised follow-up of your case",
+          "Negotiation with your bank",
+          "Succession research"
         ]
       },
       "immobilier": {
-        "Title": "Property & Rental Projects",
-        "Intro": "Protection and recovery of rental income from operators or tenants.",
-        "Description": "Buying, selling, renting or managing a rental property: we support you at every stage of your property project, with rigorous and personalised administrative follow-up.",
+        "Title": "Property and rental projects",
+        "Intro": "Our expertise and professionalism at the service of your property.",
+        "ServicesLabel": "Advice and assistance with",
         "Services": [
-          "Support with buying or selling procedures",
-          "Management of rental files",
-          "Administrative follow-up of your property project",
-          "Advice tailored to your situation"
+          "Buying, selling and renting",
+          "Rental management",
+          "Administrative follow-up",
+          "Management and maintenance of your property while you are abroad",
+          "Recovery of rent from operators of senior residences, tourist residences or nursing homes"
         ]
       },
       "Fraud": {
         "Title": "Fraud",
-        "Intro": "Recovery of amounts unlawfully debited from your bank account.",
-        "Description": "Achat, vente, location ou gestion locative : nous vous accompagnons à chaque étape de votre projet immobilier, avec un suivi administratif rigoureux et personnalisé.",
+        "Intro": "Assistance in cases of online misappropriation of funds.",
         "Services": [
-          "Accompagnement dans vos démarches d'achat ou de vente",
-          "Gestion des dossiers de location",
-          "Suivi administratif de votre projet immobilier",
-          "Conseils adaptés à votre situation"
+          "Recovery of funds from your bank in cases of online misappropriation",
+          "Review of bank statements and email correspondence",
+          "Tracing misappropriated funds",
+          "Personalised and urgent intervention with the banks concerned"
+        ]
+      },
+      "coaching": {
+        "Title": "Management coaching",
+        "Intro": "Short-term management assignments.",
+        "Services": [
+          "Analysis of the issue",
+          "Proposals for practical solutions",
+          "On-site intervention with staff and training if needed",
+          "Coaching until the issue is resolved",
+          "Profitability analysis and resolution of staff-related issues"
         ]
       }
     }

@@ -78,12 +78,15 @@ export default async function DomainPage({
         </p>
 
         <div className="rounded-3xl border border-[#a98c58]/20 bg-stone-50/60 p-8 sm:p-10">
-          <p className="leading-relaxed text-stone-600">{t("Description")}</p>
+          {t.has("Description") && (
+            <>
+              <p className="leading-relaxed text-stone-600">{t("Description")}</p>
+              <div className="my-8 h-px w-full bg-linear-to-r from-[#a98c58]/30 to-transparent" />
+            </>
+          )}
 
-          <div className="mt-8 h-px w-full bg-linear-to-r from-[#a98c58]/30 to-transparent" />
-
-          <h2 className="mt-8 mb-5 text-xs font-semibold uppercase tracking-widest text-stone-400">
-            {tPage("ServicesLabel")}
+          <h2 className="mb-5 text-xs font-semibold uppercase tracking-widest text-stone-400">
+            {t.has("ServicesLabel") ? t("ServicesLabel") : tPage("ServicesLabel")}
           </h2>
 
           <ul className="space-y-4">
