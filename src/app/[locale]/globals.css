@@ -37,10 +37,6 @@ body {
   .home-hero-touch-actions {
     display: none;
   }
-
-  .home-hero-tooltip {
-    display: block;
-  }
 }
 
 @media (max-width: 63.999rem) and (orientation: portrait), (hover: none) and (orientation: portrait) {
